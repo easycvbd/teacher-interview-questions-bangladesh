@@ -1,52 +1,40 @@
-# 👩‍🏫 Teacher Interview Questions Bangladesh — Easy CV BD | শিক্ষক ইন্টারভিউ প্রশ্ন ও টিপস
+# Teacher Interview Questions Bangladesh — শিক্ষক ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+স্কুল, কলেজ ও কোচিং শিক্ষক পদের ভাইভায় নিয়োগকর্তা দেখেন **বিষয়জ্ঞান, lesson plan** আর **classroom management** ও দুর্বল শিক্ষার্থীদের সাহায্য করার মানসিকতা। অনেক জায়গায় ছোট demo class-ও নেওয়া হয়। এই পেজে **teacher viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Teacher interview questions and viva tips for Bangladesh** by Easy CV BD — sample questions for school, college and coaching teacher jobs.
+👉 **[লাইভ teacher প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/teacher-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**Easy CV BD-এর বাংলাদেশের শিক্ষক ইন্টারভিউ প্রশ্ন ও ভাইভা টিপস** — স্কুল, কলেজ ও কোচিং শিক্ষক চাকরির নমুনা প্রশ্ন।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> ✅ Public demo/SEO guide only — README only, sample questions only, no source code, no full dump. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, শুধু নমুনা প্রশ্ন, সোর্স কোড নেই।
+1. Tell us about yourself.
+2. Why do you want to be a teacher?
+3. How do you manage a noisy classroom?
+4. How do you prepare a lesson plan?
+5. How will you help weak students?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live teacher interview questions / লাইভ শিক্ষক ইন্টারভিউ প্রশ্ন | https://easycvbd.com/interview-question-generator/teacher-interview-questions.php |
-| 🎤 All interview categories / সব ইন্টারভিউ ক্যাটাগরি | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- **বিষয়জ্ঞান** — নিজের বিষয়ের মূল অধ্যায়গুলো ঝালাই করা
+- **Lesson plan** — উদ্দেশ্য, উপকরণ, ধাপ ও মূল্যায়নসহ পাঠ পরিকল্পনা
+- **Classroom management** — শৃঙ্খলা, অংশগ্রহণ ও সময় ব্যবস্থাপনা
+- **Demo class** — একটি ছোট পাঠ সহজভাবে উপস্থাপনের অনুশীলন
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Tell us about yourself. | আপনার সম্পর্কে বলুন। |
-| 2 | Why do you want to be a teacher? | কেন শিক্ষক হতে চান? |
-| 3 | How do you manage a noisy classroom? | কোলাহলপূর্ণ ক্লাস কীভাবে সামলাবেন? |
-| 4 | How do you prepare a lesson plan? | লেসন প্ল্যান কীভাবে তৈরি করেন? |
-| 5 | How will you help weak students? | দুর্বল শিক্ষার্থীদের কীভাবে সাহায্য করবেন? |
+- বিষয় ও demo class-এর টপিক ঝালাই করুন
+- ধৈর্য, স্পষ্টতা ও শিক্ষার্থীর প্রতি যত্ন দেখান
+- ফরমাল পোশাকে আগে পৌঁছান, ভদ্র ও আত্মবিশ্বাসী থাকুন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise your subject and demo class topic | বিষয় ও ডেমো ক্লাসের টপিক ঝালাই করুন |
-| Show patience, clarity and student care | ধৈর্য, স্পষ্টতা ও শিক্ষার্থী যত্ন দেখান |
-| Formal dress, arrive early, be polite | ফরমাল পোশাক, আগে পৌঁছান, ভদ্র হোন |
-| Answer short, clear and confident | সংক্ষেপে, পরিষ্কার ও আত্মবিশ্বাসে উত্তর দিন |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ teacher category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`teacher interview questions bangladesh` · `teacher viva bd` · `শিক্ষক ইন্টারভিউ প্রশ্ন` · `শিক্ষক ভাইভা` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| More questions? | আরও প্রশ্ন? | ✅ Open the live category page. / লাইভ ক্যাটাগরি পেজ খুলুন। |
-| Demo class? | ডেমো ক্লাস? | ✅ Prepare one short lesson. / একটি ছোট পাঠ তৈরি রাখুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — teacher interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
